@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Muhammad%20Bin%20Shayan&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Data%20Science%20Student%20%40%20FAST-NUCES%20Karachi&descAlignY=58&descSize=17" width="100%" alt="Muhammad Bin Shayan, Data Science student at FAST-NUCES Karachi"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B8EEA&center=true&vCenter=true&width=550&lines=Working+on+Data+Science+and+ML; alt="Working on Data Science and ML"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1200&color=3B8EEA&center=true&vCenter=true&width=550&lines=Working+on+Data+Science+and+ML" alt="Working on Data Science and ML"/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-bin-shayan-1339b0278/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/MuhammadbinShayan08)
