@@ -55,17 +55,10 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3>Student Dropout Prediction</h3>
-<p>Intro to Data Science project on predicting student dropout.</p>
+<h3><a href="https://github.com/MuhammadbinShayan08/Student-Dropout-Predictor">Student Dropout Prediction</a></h3>
+<p>Predicts university dropout with AdaBoost (0.91 ROC-AUC) and a Flask web app. Built with Muhammad Arqam.</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Data%20Science-444444?style=flat-square" alt="Data Science"/></p>
 </td>
-<td width="50%" valign="top">
-<h3>ATM Banking System</h3>
-<p>Computer Organization and Assembly Language group project.</p>
-<p><img src="https://img.shields.io/badge/x86%20MASM-6E4C13?style=flat-square" alt="x86 MASM"/> <img src="https://img.shields.io/badge/Irvine32-444444?style=flat-square" alt="Irvine32"/></p>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/MuhammadbinShayan08/Python-Projects">Python Projects</a></h3>
 <p>AI Chatbot, PDF Merger, Jarvis Voice Assistant and Mini Games Collection.</p>
@@ -79,6 +72,14 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=MuhammadbinShayan08&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+## Most Used Languages
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadbinShayan08&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
 </div>
 
