@@ -79,7 +79,7 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadbinShayan08&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadbinShayan08&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Most used languages"/>
 
 </div>
 
