@@ -6,6 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/muhammad-bin-shayan-1339b0278/)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/MuhammadbinShayan08)
+![Profile views](https://komarev.com/ghpvc/?username=MuhammadbinShayan08&style=for-the-badge&color=2c5364)
 
 </div>
 
@@ -16,6 +17,10 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 - **Working on:** data analytics skills (Python, SQL, Power BI, EDA)
 - **Learning:** APIs, machine learning and open source
 - **Looking for:** data analyst / data science internships (Pakistan or remote)
+
+| Studying | Building | Exploring | Practicing |
+|---|---|---|---|
+| BS Data Science | Course and personal projects | Machine learning and APIs | Python, SQL, Power BI, EDA |
 
 ## Tech Stack
 
@@ -35,19 +40,53 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 
 ## Featured Projects
 
-| Project | What it is | Built with |
-|---|---|---|
-| [**Traffic Signal Simulation**](https://github.com/MuhammadbinShayan08/Traffic-Signal-Simulation) | OOP semester project with a night/day toggle, pedestrian indicators, a player vehicle and report generation | C++, SFML |
-| [**Tourism Management System**](https://github.com/MuhammadbinShayan08/Tourism-Mangement-System) | Tourism management app with a graphical interface | C, Raylib |
-| [**Python Projects**](https://github.com/MuhammadbinShayan08/Python-Projects) | AI Chatbot, PDF Merger, Jarvis Voice Assistant and Mini Games Collection | Python |
-| **Student Dropout Prediction** | Intro to Data Science project | Python |
-| **ATM Banking System** | Computer Organization and Assembly Language group project | x86 MASM, Irvine32 |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/MuhammadbinShayan08/Traffic-Signal-Simulation">Traffic Signal Simulation</a></h3>
+<p>Night/day toggle, pedestrian indicators, a player vehicle and report generation.</p>
+<p><img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/> <img src="https://img.shields.io/badge/SFML-8CC445?style=flat-square&logo=sfml&logoColor=white" alt="SFML"/> <img src="https://img.shields.io/badge/OOP-444444?style=flat-square" alt="OOP"/></p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/MuhammadbinShayan08/Tourism-Mangement-System">Tourism Management System</a></h3>
+<p>Tourism management app with a graphical interface.</p>
+<p><img src="https://img.shields.io/badge/C-555555?style=flat-square&logo=c&logoColor=white" alt="C"/> <img src="https://img.shields.io/badge/Raylib-000000?style=flat-square" alt="Raylib"/> <img src="https://img.shields.io/badge/GUI-444444?style=flat-square" alt="GUI"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Student Dropout Prediction</h3>
+<p>Intro to Data Science project on predicting student dropout.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Data%20Science-444444?style=flat-square" alt="Data Science"/></p>
+</td>
+<td width="50%" valign="top">
+<h3>ATM Banking System</h3>
+<p>Computer Organization and Assembly Language group project.</p>
+<p><img src="https://img.shields.io/badge/x86%20MASM-6E4C13?style=flat-square" alt="x86 MASM"/> <img src="https://img.shields.io/badge/Irvine32-444444?style=flat-square" alt="Irvine32"/></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/MuhammadbinShayan08/Python-Projects">Python Projects</a></h3>
+<p>AI Chatbot, PDF Merger, Jarvis Voice Assistant and Mini Games Collection.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/></p>
+</td>
+</tr>
+</table>
 
 ## GitHub Activity
 
 <div align="center">
 
 <img src="https://streak-stats.demolab.com?user=MuhammadbinShayan08&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+</div>
+
+## 3D Contribution Graph
+
+<div align="center">
+
+<img src="./profile-3d-contrib/profile-night-view.svg" width="100%" alt="3D contribution graph"/>
 
 </div>
 
