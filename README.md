@@ -77,12 +77,17 @@ I'm a 2nd-year BS Data Science student from Karachi, graduating in 2029. I like 
 
 ## Most Used Languages
 
+## Python Projects Repo
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MuhammadbinShayan08&layout=compact&theme=tokyonight&hide_border=true&hide=jupyter%20notebook&size_weight=0.5&count_weight=0.5" alt="Most used languages"/>
+<a href="https://github.com/MuhammadbinShayan08/Python-Projects">
+<img src="https://img.shields.io/badge/Python-90%25-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="90% Python in my Python-Projects repo"/>
+</a>
+
+Share of Python code in my Python-Projects repository
 
 </div>
-
 ## 3D Contribution Graph
 
 <div align="center">
