@@ -24,4 +24,3 @@ jobs:
           git add -A
           git diff --staged --quiet || git commit -m "Update 3D graph"
           git push
-
